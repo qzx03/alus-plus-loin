@@ -1,0 +1,68 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: black;
+    background-image: url('/prototype/assets/Rotating_earth_animated.gif');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+    width: 320px;
+    height: 400px;
+    padding: 25px 20px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #0B1E37 0%, #4E7EA0 50%, #2A5A66 100%);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    color: #EFEFEF;
+}
+
+.container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.container #cityIN {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgba(42, 90, 102, 0.8);
+    color: white;
+    font-size: 16px;
+}
+
+.container #cityIN::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.container button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #2A5A66;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.container button:hover {
+    background-color: #4E7EA0;
+}
+
+.container h1, .container h3, .container p {
+    margin: 8px 0;
+}
+
+.container img {
+    margin: 12px 0;
+    max-width: 100px;
+}
