@@ -1,0 +1,87 @@
+nav {
+    display: flex;
+}
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-left: -25px;
+}
+nav img {
+    width: 75px;
+    height: 75px;
+}
+nav ul li {
+    list-style: none;
+}
+nav ul hr {
+    margin-top: 0;
+    height: 3rem;
+}
+nav ul button {
+    padding: 10px 34.5px;
+    background-color: hsla(0, 0%, 100%, 0);
+    border: 0px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+nav ul button:hover {
+    background-color: rgb(239, 238, 238);
+    cursor: pointer;
+}
+#hr1 {
+    margin-top: -14px;
+}
+
+
+
+
+.box {
+    border: 2px black solid;
+    height: 460px;
+    width: 300px;
+    text-align: center;
+    padding-top: 20px;
+    position: relative;
+    border-radius: 10px;
+}
+
+.boxContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+}
+.searchBar img {
+    width: 13px;
+    height: 13px;
+    margin-left: 4px;
+}
+.searchBar input{
+    border: none;
+    outline: none;
+    background-color: transparent;
+    margin-left: 5px;
+    height: 30px;
+}
+.searchBar {
+    background-color: rgb(237, 236, 236);
+    height: 40px;
+    width: 400px;
+    border-radius: 30px;
+    border: 1px rgb(173, 172, 172) solid;
+    display: flex;
+    align-items: center;
+}
+.box img{
+    width: 130px;
+}
+.box h1, .box h3{
+    position: absolute;
+    bottom: 0;
+}
+nav ul button.active {
+    background-color: rgb(109, 118, 218);
+}
